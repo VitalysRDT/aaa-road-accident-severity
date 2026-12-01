@@ -1,0 +1,15 @@
+# Versions avec lesquelles le projet a été exécuté en local (Python 3.12).
+# Sur Colab, tout est déjà installé sauf optuna (le notebook l'installe si besoin).
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+lightgbm==4.7.0
+optuna==5.1.0
+torch==2.15.0
+jupyter
