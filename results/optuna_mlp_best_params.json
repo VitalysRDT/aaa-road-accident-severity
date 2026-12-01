@@ -1,0 +1,9 @@
+{
+  "n_couches": 2,
+  "n_cachees": 436,
+  "dropout": 0.2540432210184329,
+  "lr": 0.000730903942411815,
+  "weight_decay": 0.00012097427002045452,
+  "batch_size": 512,
+  "meilleure_epoque": 5
+}
