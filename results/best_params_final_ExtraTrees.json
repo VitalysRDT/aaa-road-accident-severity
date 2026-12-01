@@ -1,0 +1,6 @@
+{
+  "clf__class_weight": null,
+  "clf__max_depth": 15,
+  "clf__max_features": 0.8,
+  "clf__min_samples_leaf": 3
+}
