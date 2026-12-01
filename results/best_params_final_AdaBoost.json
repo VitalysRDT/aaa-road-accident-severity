@@ -1,0 +1,5 @@
+{
+  "clf__estimator__max_depth": 3,
+  "clf__learning_rate": 0.23841649764160971,
+  "clf__n_estimators": 472
+}
