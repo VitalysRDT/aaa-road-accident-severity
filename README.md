@@ -33,7 +33,7 @@ Jeu de test : 17 190 conducteurs (20 %, séparation groupée par accident), jama
 
 - Les modèles de **gradient boosting** sont à égalité (bootstrap apparié par accident) : on garde un modèle simple, un LightGBM seul plutôt que le stacking (règle « à une erreur-type près »). Ils battent nettement le MLP et les régressions logistiques, surtout grâce aux **interactions** entre variables.
 - Le **feature engineering** compte bien plus que le choix du modèle : −0,055 d'AP sans les variables construites (écart de masse, densité de la commune…).
-- Avec un seuil « secours », le modèle détecte **80 % des cas graves** en alertant pour 28 % des conducteurs.
+- Avec un seuil « secours », le modèle détecte **79,5 % des cas graves** en alertant pour 28,5 % des conducteurs.
 - Limites : la base ne contient que des accidents avec au moins une victime (biais de sélection), l'indicateur « blessé hospitalisé » n'est plus labellisé depuis 2019, et une seule année est étudiée.
 
 ## Données
